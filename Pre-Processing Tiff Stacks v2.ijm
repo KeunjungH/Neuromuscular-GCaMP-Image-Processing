@@ -1,8 +1,6 @@
 // Annika Naveen
 // August 5th, 2024
 // Purpose: use on the raw data exported from the Phenix to consolidate time series / z-stacks / multiple channels
-// I've only actually tested this in the context of time series, as well as z-stack + multiple channels, but it should be
-//	set up to work for more combinations of measurement types
 
 // NOTE: use the filepath to the actual name of the measurements taken; the macro will open the "Images" folder itself
 // NOTE: assumes that the files will be still be named with the exported format "r02c02f01p01-ch1sk6fk1fl1.tiff"
